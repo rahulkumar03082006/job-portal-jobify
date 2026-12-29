@@ -1,0 +1,16 @@
+{
+  "name": "job-portal",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "Frontend",
+    "Backend"
+  ],
+  "scripts": {
+    "dev": "cd Frontend && ./node_modules/.bin/vite build && cd .. && node Backend/index.js",
+    "build": "cd Frontend && ./node_modules/.bin/vite build",
+    "start": "node Backend/index.js",
+    "lint": "cd Frontend && ./node_modules/.bin/eslint ."
+  }
+}
